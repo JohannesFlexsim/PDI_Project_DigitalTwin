@@ -1,0 +1,11 @@
+# Dependências do Projeto - PDI Digital Twin PoC
+# Instale com: pip install -r requirements.txt
+
+# Detecção de objetos com YOLOv8
+ultralytics>=8.0.0
+
+# OpenCV para captura e processamento de imagens
+opencv-python>=4.8.0
+
+# NumPy para manipulação de arrays
+numpy>=1.24.0
